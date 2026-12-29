@@ -1,0 +1,15 @@
+{
+  "name": "twinpr",
+  "version": "0.1.0",
+  "description": "Finds open pull requests that do the same work. For maintainers with a full queue, and for contributors before they start.",
+  "type": "module",
+  "bin": { "twinpr": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.12" },
+  "scripts": { "test": "node --test test/twinpr.test.js" },
+  "keywords": ["github", "pull-request", "duplicate", "maintainers", "triage", "open-source", "ai-agents", "cli"],
+  "author": "Niamat Ullah (https://github.com/naimatullah32)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/naimatullah32/twinpr.git" }
+}
